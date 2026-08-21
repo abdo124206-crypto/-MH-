@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c080b">
+<title>MH — حبوبتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c080b;--bg2:#170d12;--ink:#f7eee9;--muted:#c7aeb2;--rose:#e99ba5;--rose2:#c97986;--gold:#e9b99b;--line:rgba(255,220,215,.18);--glass:rgba(24,14,19,.62)}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Amiri,serif}body{overflow-x:hidden}
+button,input{font:inherit}.screen{min-height:100svh;display:none;position:relative;isolation:isolate;overflow:hidden}.screen.on{display:flex;animation:fade .75s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.bg{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;background-image:linear-gradient(rgba(8,5,8,.38),rgba(8,5,8,.62)),var(--photo);z-index:-3}
+.bg:after{content:"";position:absolute;inset:-20%;background:radial-gradient(circle,rgba(255,214,207,.06) 0 1px,transparent 2px);background-size:38px 38px;transform:rotate(12deg);opacity:.55}
+.flower{position:absolute;z-index:-1;opacity:.45;filter:blur(.2px);font-size:clamp(90px,22vw,230px);color:#5b2935}.f1{left:-45px;bottom:-30px;transform:rotate(18deg)}.f2{right:-45px;top:4%;transform:rotate(-25deg)}
+.container{width:min(92%,720px);margin:auto;padding:34px 0;position:relative}.center{text-align:center}.eyebrow{text-transform:uppercase;letter-spacing:4px;font:500 12px "Cormorant Garamond",serif;color:#d8aab2}.script{font-family:"Great Vibes",cursive}.serif{font-family:"Cormorant Garamond",serif}
+.mh{font:600 clamp(72px,22vw,120px)/.75 "Cormorant Garamond",serif;letter-spacing:-18px;padding-left:18px;display:inline-block;position:relative}.mh:before{content:"♥";position:absolute;top:-27px;left:50%;font:22px serif;transform:translateX(-50%);color:#f2a6b1}
+.watermarks{position:absolute;inset:0;pointer-events:none;z-index:-1}.wm{position:absolute;color:#d98897;opacity:.15;font:600 35px "Cormorant Garamond",serif}.wm:nth-child(1){top:5%;left:6%}.wm:nth-child(2){top:23%;right:5%}.wm:nth-child(3){bottom:20%;left:3%}.wm:nth-child(4){bottom:8%;right:8%}.wm:nth-child(5){top:48%;left:45%}
+.card{background:linear-gradient(135deg,rgba(255,235,229,.075),rgba(255,255,255,.025));border:1px solid var(--line);box-shadow:0 30px 90px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.05);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:28px}
+.btn{border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.055);padding:13px 24px;border-radius:999px;cursor:pointer;transition:.25s;box-shadow:0 10px 30px rgba(0,0,0,.2)}.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.1)}.primary{background:linear-gradient(135deg,#f3b2b5,#dc7f8e);color:#291117;border:0;font-weight:700}
+.input{display:flex;max-width:390px;margin:24px auto 0;padding:5px;border:1px solid var(--line);background:rgba(0,0,0,.28);border-radius:999px}.input input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:#fff;padding:12px 17px;text-align:center}.input .btn{padding:10px 18px}
+.err{height:24px;color:#e99ba5;font-size:13px}.music{position:fixed;top:16px;left:16px;z-index:50;border:1px solid var(--line);background:rgba(12,8,11,.72);color:#fff;border-radius:999px;padding:9px 15px;backdrop-filter:blur(12px);cursor:pointer}.hidden{display:none!important}
+.float-heart{position:fixed;bottom:-30px;z-index:0;color:#ef9ca8;opacity:.24;animation:rise linear infinite;pointer-events:none}@keyframes rise{to{transform:translateY(-115vh) rotate(28deg);opacity:0}}
+
+.envelope-wrap{min-height:100svh;display:grid;place-items:center}.envelope-box{width:min(88vw,520px);height:min(58vw,310px);min-height:220px;position:relative;perspective:1000px;cursor:pointer;margin:25px auto}.env{position:absolute;inset:0;background:linear-gradient(135deg,#b86f69,#7d3f4a);border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.13);overflow:visible}.env:before,.env:after{content:"";position:absolute;inset:0}.env:before{clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%);background:#8e4c54}.env:after{clip-path:polygon(0 100%,50% 47%,100% 100%);background:#a95c61}.flap{position:absolute;inset:0 0 auto 0;height:60%;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(135deg,#d79483,#b76e69);transform-origin:50% 0;transition:1s;z-index:5}.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:#5d1e2b;border:2px solid #dca0a3;box-shadow:0 8px 20px rgba(0,0,0,.3);font:700 28px "Cormorant Garamond";z-index:7}.paper{position:absolute;z-index:4;left:9%;right:9%;bottom:7%;height:84%;background:#f2e0d5;color:#3a2024;border-radius:4px;display:grid;place-items:center;font:600 25px "Cormorant Garamond";transition:1s}.opened .flap{transform:rotateX(180deg)}.opened .paper{transform:translateY(-48%);z-index:6}.open-label{margin-top:26px}.tap{font-size:13px;color:var(--muted);margin-top:10px}
+
+.letter{padding:34px;max-width:680px;margin:auto;position:relative;background:linear-gradient(135deg,rgba(244,223,211,.97),rgba(224,194,181,.95));color:#342024;border-radius:4px;box-shadow:0 25px 80px rgba(0,0,0,.45)}.letter:before{content:"";position:absolute;inset:10px;border:1px solid rgba(74,35,40,.16);pointer-events:none}.letter .mh{font-size:52px;color:#3d2027;letter-spacing:-12px}.typed{font-size:18px;line-height:2.15;white-space:pre-wrap;min-height:360px;margin-top:20px;text-align:right}.continue{margin-top:22px}.pen{position:absolute;right:-15px;bottom:-30px;font-size:65px;transform:rotate(-25deg);opacity:.8}
+
+.count-title{font:italic 600 clamp(42px,12vw,70px)/1 "Cormorant Garamond",serif}.count-sub{color:var(--muted);margin-top:10px}.count-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:35px auto 16px}.unit{padding:17px 8px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid var(--line)}.unit b{display:block;font:600 38px "Cormorant Garamond"}.unit span{font-size:12px;color:#c9b1b5}.small-note{font-size:12px;color:#a98f94}
+
+.quiz-card{padding:27px;max-width:650px;margin:auto}.quiz-head{display:flex;justify-content:space-between;align-items:end;gap:10px;color:var(--muted);font-size:13px}.bar{height:5px;background:rgba(255,255,255,.1);border-radius:10px;margin:14px 0 25px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#d97d8a,#f1b2ad);border-radius:10px}.q{font:italic 600 clamp(34px,10vw,56px) "Cormorant Garamond";text-align:center;line-height:1.05;margin:12px 0 26px}.options{display:grid;gap:11px}.opt{padding:15px 16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#fff;cursor:pointer}.opt:hover{background:rgba(234,145,155,.13);border-color:rgba(234,145,155,.45)}.feedback{min-height:55px;text-align:center;color:#f0b9c0;font-size:18px;padding-top:17px}
+.result{text-align:center;padding:35px}.score-ring{width:170px;height:170px;border-radius:50%;margin:25px auto;display:grid;place-items:center;background:radial-gradient(circle,#25131b 59%,transparent 60%),conic-gradient(#ef9ca7 0 var(--score),rgba(255,255,255,.12) var(--score) 100%);font:600 48px "Cormorant Garamond";border:1px solid var(--line)}.answers{margin-top:22px;text-align:right}.answers p{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);margin:0;color:#d7c0c4;font-size:14px}
+
+@media(max-width:520px){.container{padding:22px 0}.letter{padding:24px 18px}.typed{font-size:16px;line-height:2.05;min-height:420px}.pen{font-size:50px;right:-8px}.count-grid{grid-template-columns:repeat(3,1fr)}.unit b{font-size:30px}.quiz-card{padding:22px}.q{font-size:38px}.envelope-box{min-height:210px}}
+</style>
+</head>
+<body>
+<audio id="audio" src="song.mp3" preload="auto" loop></audio>
+<button id="music" class="music hidden">♫ <span>الموسيقى</span></button>
+
+<section id="s1" class="screen on" style="--photo:url('assets/login.jpg')"><div class="bg"></div><div class="flower f1">✿</div><div class="flower f2">✿</div><div class="watermarks"><i class="wm">MH</i><i class="wm">MH</i><i class="wm">MH</i><i class="wm">MH</i><i class="wm">MH</i></div>
+<div class="container center">
+<div class="mh">MH</div><div class="eyebrow">Some stories don't need an ending... ♥</div>
+<div class="input"><input id="password" type="password" placeholder="Enter our secret ♥"><button class="btn primary" onclick="return unlock()">→</button></div><div id="err" class="err"></div>
+</div></section>
+
+<section id="s2" class="screen" style="--photo:url('assets/envelope.jpg')"><div class="bg"></div><div class="flower f1">✿</div><div class="flower f2">✿</div><div class="container envelope-wrap center">
+<div><div class="eyebrow">For you...</div><div id="envbox" class="envelope-box" onclick="openEnvelope()"><div class="env"></div><div class="flap"></div><div class="paper">for you... ♥</div><div class="seal">MH</div></div><button class="btn primary open-label" onclick="openEnvelope()">Open the letter ♥</button><div class="tap">Tap to start the music</div></div>
+</div></section>
+
+<section id="s3" class="screen" style="--photo:url('assets/letter.jpg')"><div class="bg"></div><div class="container"><div class="letter">
+<div class="center"><div class="mh">MH</div></div><div id="typed" class="typed"></div><div id="cw" class="center hidden"><button class="btn primary continue" onclick="go('s4')">كمّلي يا روحي ♥</button></div><div class="pen">✒</div>
+</div></div></section>
+
+<section id="s4" class="screen" style="--photo:url('assets/counter.jpg')"><div class="bg"></div><div class="flower f1">✿</div><div class="flower f2">✿</div><div class="container center">
+<div class="eyebrow">Our time together ♥</div><div class="count-title">Our Little Time</div><div class="count-sub">Every second with you is a blessing...</div><div id="count" class="count-grid"></div><div class="small-note">and counting... ♥</div><button class="btn primary continue" onclick="startGame()">ابدئي اللعبة ❤️</button>
+</div></section>
+
+<section id="s5" class="screen" style="--photo:url('assets/game.jpg')"><div class="bg"></div><div class="container"><div class="quiz-card card"><div class="center"><div class="eyebrow">Our Little Game ♥</div><div class="count-title" style="font-size:42px;margin-top:5px">أسئلتنا</div><div class="small-note">جاوبي على الخمسة وشوفي النتيجة ❤️</div></div><div id="quiz"></div></div></div></section>
+
+<script>
+const MSG=`مش هتكلم كتير ولا هقول كلام ف الفاضى
+
+حابب ائكدلك بس للمره المليون انى بحبك وهفضل احبك مهما بعدت ومهما طالت المسافات ومهما غبت ومهما بعدت بحبك نتى وبس ولا اقدر ابص لغيرك ولا افكر حتى
+
+وخليكى واثقه فيا ونا عمرى م هخذلك ولا هخليكى ولا هسمح ولو للحظه ان تندمى انك ادتينى الثقه دى يحبيبتى
+
+وانشاء الله قد وعدى وقد كلمتى معاكى وهيجى اليوم وهفكرك اننا حققنا اللى نفسنا فيه بإذن الله وعدينا كل حاجة مع بعض وهنعدى كل حاجة مع بعض ولا عمرى استغنيت ولا هستنغنى عنك يحبيبتى وربنا يخليكي ليا وميحرمنيش منك ابدا يروحي 🫶🏻💗💗💗💗`;
+const Q=[
+["إيه أول تاريخ لينا؟",["24/10/2024","26/10/2024","28/10/2024"],0,["طيب ماشي تمام شغال 😂❤️","إنتي مش مهتمة 😭😂","إنتي مش مهتمة 😭😂"]],
+["مين أول واحد اعترف للتاني؟",["أنا","إنتي"],0,["كدا إحنا تمام، ماشيين مظبوط 😂❤️","لا إنتي كدا بتحوري 😂"]],
+["مين أول واحد قال بحبك؟",["أنا","إنتي"],0,["ماشي كدا إحنا برضو ماشيين تمام 😂❤️","لا لا لا، إنتي كدا بتحوري 😂"]],
+["لفيتي وطلعتي وأنا مش هنا المرة دي ولا لا؟",["أيوه","لا"],0,["نتقابل في الشات 😂❤️","لا مش مصدق 😂"]],
+["فيه حاجة مزعلاكي مني ومخبيها عليا ولا لا؟",["أيوه","لا"],0,["طيب خشي احكيلي في الشات ❤️","مش مصدق الصراحة 😂"]]
+];
+let qi=+localStorage.getItem("mh_qi")||0, ans=JSON.parse(localStorage.getItem("mh_ans")||"[]");
+const $=id=>document.getElementById(id);
+function hearts(){for(let i=0;i<18;i++){let e=document.createElement("div");e.className="float-heart";e.textContent="♥";e.style.left=Math.random()*100+"%";e.style.fontSize=8+Math.random()*14+"px";e.style.animationDuration=8+Math.random()*8+"s";e.style.animationDelay=(-Math.random()*14)+"s";document.body.appendChild(e)}}hearts();
+function go(id){document.querySelectorAll(".screen").forEach(x=>x.classList.remove("on"));$(id).classList.add("on");window.scrollTo(0,0);if(id==="s3")type();if(id==="s4")counter();if(id==="s5")quiz()}
+window.addEventListener("load",()=>{if(document.querySelector("#s5.on"))quiz()});
+function unlock(){
+  var entered = document.getElementById("password").value.trim();
+  if (entered === "حبوبتي") {
+    document.querySelectorAll(".screen").forEach(function(x){x.classList.remove("on")});
+    document.getElementById("s2").classList.add("on");
+    window.scrollTo(0,0);
+    return false;
+  }
+  document.getElementById("err").textContent = "كلمة السر غلط";
+  return false;
+}
+document.getElementById("password").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();unlock();}});
+let opened=false;
+function openEnvelope(){if(opened)return;opened=true;$("envbox").classList.add("opened");let a=$("audio");a.play().catch(()=>{});$("music").classList.remove("hidden");setTimeout(()=>go("s3"),1100)}
+$("music").onclick=()=>{let a=$("audio");a.paused?(a.play(),$("music").innerHTML="♫ <span>الموسيقى</span>"):(a.pause(),$("music").innerHTML="♫")};
+let typed=false;
+function type(){if(typed)return;typed=true;let i=0,b=$("typed");(function t(){if(i<MSG.length){b.textContent+=MSG[i++];setTimeout(t,MSG[i-1]==="\n"?180:34)}else $("cw").classList.remove("hidden")})()}
+let interval;
+function counter(){clearInterval(interval);function tick(){let st=new Date(2024,9,24),n=new Date(),y=n.getFullYear()-st.getFullYear(),m=n.getMonth()-st.getMonth(),d=n.getDate()-st.getDate();if(d<0){m--;d+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}let sec=Math.floor((n-st)/1000),w=Math.floor(sec/604800),h=Math.floor(sec%86400/3600),mi=Math.floor(sec%3600/60),s=sec%60;$("count").innerHTML=[[y,"Years"],[m,"Months"],[w,"Weeks"],[d,"Days"],[h,"Hours"],[mi,"Minutes"],[s,"Seconds"]].map(x=>`<div class="unit"><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}tick();interval=setInterval(tick,1000)}
+function startGame(){qi=0;ans=[];localStorage.setItem("mh_qi","0");localStorage.setItem("mh_ans","[]");go("s5")}
+function quiz(){if(qi>=Q.length)return result();let [q,opts,correct,msg]=Q[qi];$("quiz").innerHTML=`<div class="quiz-head"><span style="font:italic 600 27px 'Cormorant Garamond'">Our Little Game ♥</span><span>Question ${qi+1}/${Q.length}</span></div><div class="bar"><i style="width:${((qi)/Q.length)*100}%"></i></div><div class="q">${q}</div><div class="options">${opts.map((o,i)=>`<button class="opt" onclick="pick(${i})">${o}</button>`).join("")}</div><div id="fb" class="feedback"></div>`}
+function pick(i){let [q,opts,correct,msg]=Q[qi],ok=i===correct;ans[qi]={q,choice:opts[i],ok};localStorage.setItem("mh_ans",JSON.stringify(ans));$("fb").textContent=msg[i];document.querySelectorAll(".opt").forEach(b=>b.disabled=true);setTimeout(()=>{qi++;localStorage.setItem("mh_qi",qi);quiz()},1300)}
+
+function showSaved(){
+  const box=$("saved");
+  box.innerHTML=ans.map((a,i)=>`<div style="padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:10px;align-items:center"><span><b>${i+1}.</b> ${a.choice}</span><span style="color:${a.ok?'#efb1b6':'#d6a1a7'}">${a.ok?'♥ 5/5':'♥ 0/5'}</span></div>`).join("")+
+  `<div style="text-align:center;color:#a98f94;font-size:12px;margin-top:14px">Saved automatically ♥</div>`;
+  go("s6");
+}
+function result(){let score=ans.filter(x=>x&&x.ok).length,p=Math.round(score/5*100);$("quiz").innerHTML=`<div class="result"><div class="eyebrow">Your Result ♥</div><div class="count-title">You know us so well...</div><div class="score-ring" style="--score:${p}%">${score}/5</div><div class="feedback">${score===5?"إنتي مدهلة! إنتي بتحسي بكل حاجة ❤️":"لسه فيه حاجات هنتكلم فيها 😂❤️"}</div><div class="answers">${ans.map((a,i)=>`<p>${i+1}. ${a.choice} — ${a.ok?"صح ❤️":"غلط 😂"}</p>`).join("")}</div><button class="btn primary continue" onclick="showSaved()">عرض إجاباتك ♥</button></div>`}
+</script>
+
+<section id="s6" class="screen" style="--photo:url('assets/answers.jpg')"><div class="bg"></div><div class="container">
+<div class="center"><div class="eyebrow">Your Answers ♥</div><div class="count-title" style="font-size:54px">Saved with love...</div></div>
+<div id="saved" class="card" style="padding:20px;margin-top:24px"></div>
+<div class="center"><button class="btn primary continue" onclick="go('s7')">كمّلي يا روحي ♥</button></div>
+</div></section>
+
+<section id="s7" class="screen" style="--photo:url('assets/final.jpg')"><div class="bg"></div><div class="container center" style="display:grid;place-items:center;min-height:100svh">
+<div><div class="mh">MH</div><div class="count-title" style="font-size:66px;margin-top:25px">Forever & Always</div><div class="count-sub">Thank you for being my person... ♥</div>
+<div class="card" style="padding:22px 28px;margin:30px auto;max-width:420px;font-size:18px">كل لحظة معاكي<br>هي أحلى لحظة في حياتي.. ♥</div></div>
+</div></section>
+</body>
+</html>
